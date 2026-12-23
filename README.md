@@ -28,3 +28,7 @@ Educational / portfolio project. Not affiliated with the Premier League or Fanta
 ## Skills
 
 Data Analytics, Sports Analytics, Dashboard Development, Decision Support.
+
+## Portfolio
+
+Project page: [HootaFPL Analytics by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/hootafpl-analytics/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/hootafpl-analytics/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
