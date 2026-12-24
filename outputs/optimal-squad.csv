@@ -1,0 +1,16 @@
+player_id,name,team,position,price,expected_points,total_points,form,fixture_difficulty_next5,ownership_percent,is_starter,is_captain
+162,Omar Hall,Everton,GK,5.0,3.952,46,2.8,2.51,19.6,True,False
+372,Lucas Tanaka,Southampton,DEF,5.3,4.459,73,4.0,2.42,29.7,True,False
+373,Lucas Vidal,Southampton,DEF,5.0,4.369,47,1.6,2.55,20.4,True,False
+211,Pablo Zielinski,Ipswich,DEF,6.6,4.23,72,2.8,2.52,30.3,True,False
+380,Ivan Foster,Southampton,MID,10.9,5.352,63,3.2,2.46,26.1,True,False
+173,Fabio Vaughn,Everton,MID,7.5,4.966,52,2.0,2.28,23.3,True,False
+219,Theo Jones,Ipswich,MID,7.8,4.836,67,2.8,2.2,28.2,True,False
+291,Noah Zamora,Man City,MID,6.7,4.526,87,3.8,2.4,38.7,True,False
+181,Rafael Garcia,Everton,FWD,10.9,6.017,110,7.2,2.19,54.9,True,True
+296,Marco Baker,Man City,FWD,7.1,5.057,78,3.2,2.26,30.4,True,False
+250,Carlos Eriksen,Leicester,FWD,8.7,4.958,135,8.8,3.56,67.3,True,False
+277,Ivan Urban,Man City,GK,4.2,3.458,52,4.0,2.6,22.3,False,False
+144,Jack Novak,Crystal Palace,DEF,4.7,3.961,68,2.0,2.63,28.2,False,False
+145,Harry Upton,Crystal Palace,DEF,4.3,3.573,66,2.2,2.69,28.8,False,False
+221,George Adams,Ipswich,MID,5.3,3.74,59,3.0,2.66,21.4,False,False

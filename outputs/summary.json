@@ -1,0 +1,108 @@
+{
+  "data_note": "Fully synthetic seeded data. No real player data is used.",
+  "seed": 42,
+  "players": 460,
+  "teams": 20,
+  "gameweeks_simulated": 20,
+  "player_gameweek_rows": 9200,
+  "train_rows": 6900,
+  "test_rows": 2300,
+  "test_from_gameweek": 16,
+  "best_model": "Ridge regression",
+  "metrics": {
+    "Ridge regression": {
+      "mae": 1.8479,
+      "rmse": 2.6781,
+      "r2": 0.215
+    },
+    "Random forest": {
+      "mae": 1.8776,
+      "rmse": 2.7063,
+      "r2": 0.1984
+    },
+    "Gradient boosting": {
+      "mae": 1.8458,
+      "rmse": 2.7868,
+      "r2": 0.15
+    },
+    "Train mean baseline": {
+      "mae": 2.1638,
+      "rmse": 3.0235,
+      "r2": -0.0006
+    },
+    "Form baseline": {
+      "mae": 2.1055,
+      "rmse": 3.0993,
+      "r2": -0.0513
+    }
+  },
+  "squad": {
+    "checks": {
+      "squad_size_15": true,
+      "position_quotas": true,
+      "within_budget": true,
+      "max_three_per_team": true,
+      "starting_eleven": true,
+      "legal_formation": true,
+      "one_captain_in_starters": true,
+      "no_duplicate_players": true
+    },
+    "all_passed": true,
+    "cost": 100.0,
+    "budget": 100.0,
+    "remaining": 0.0,
+    "formation": "3-4-3",
+    "starting_expected_points": 52.72,
+    "captain": "Rafael Garcia",
+    "captain_expected_points": 6.02,
+    "total_expected_points_with_captain": 58.74,
+    "bench_expected_points": 14.73,
+    "objective": 62.422
+  },
+  "greedy_baseline": {
+    "checks": {
+      "squad_size_15": true,
+      "position_quotas": true,
+      "within_budget": true,
+      "max_three_per_team": true,
+      "starting_eleven": true,
+      "legal_formation": true,
+      "one_captain_in_starters": true,
+      "no_duplicate_players": true
+    },
+    "all_passed": true,
+    "cost": 99.8,
+    "budget": 100.0,
+    "remaining": 0.2,
+    "formation": "4-5-1",
+    "starting_expected_points": 50.57,
+    "captain": "Marco Baker",
+    "captain_expected_points": 5.06,
+    "total_expected_points_with_captain": 55.63,
+    "bench_expected_points": 13.87,
+    "objective": 59.098
+  },
+  "objective_gain_over_greedy": 3.324,
+  "top_captain_pick": {
+    "name": "Rafael Garcia",
+    "team": "Everton",
+    "position": "FWD",
+    "price": 10.9,
+    "expected_points": 6.017,
+    "captain_expected_points": 12.03,
+    "form": 7.2,
+    "next_fixture_difficulty": 2,
+    "next_is_home": 0,
+    "ownership_percent": 54.9,
+    "differential_score": 2.714
+  },
+  "top_ranked_player": {
+    "name": "Lucas Tanaka",
+    "team": "Southampton",
+    "position": "DEF",
+    "price": 5.3,
+    "expected_points": 4.459,
+    "value_score": 0.8413,
+    "composite_score": 95.39
+  }
+}

@@ -1,0 +1,16 @@
+player_id,name,team,position,price,expected_points,total_points,form,fixture_difficulty_next5,ownership_percent,is_starter,is_captain
+162,Omar Hall,Everton,GK,5.0,3.952,46,2.8,2.51,19.6,True,False
+372,Lucas Tanaka,Southampton,DEF,5.3,4.459,73,4.0,2.42,29.7,True,False
+165,Samuel Herrera,Everton,DEF,5.5,4.395,68,2.8,2.39,29.2,True,False
+373,Lucas Vidal,Southampton,DEF,5.0,4.369,47,1.6,2.55,20.4,True,False
+374,Noah Jones,Southampton,DEF,4.8,4.358,39,1.4,2.4,13.2,True,False
+173,Fabio Vaughn,Everton,MID,7.5,4.966,52,2.0,2.28,23.3,True,False
+265,Alex Eriksen,Liverpool,MID,12.1,4.896,123,6.0,3.17,60.3,True,False
+219,Theo Jones,Ipswich,MID,7.8,4.836,67,2.8,2.2,28.2,True,False
+266,Yusuf Walker,Liverpool,MID,10.0,4.676,113,6.8,3.1,54.6,True,False
+288,Gabriel Lewis,Man City,MID,9.0,4.609,63,4.4,2.61,26.5,True,False
+296,Marco Baker,Man City,FWD,7.1,5.057,78,3.2,2.26,30.4,True,True
+139,Carlos Upton,Crystal Palace,GK,4.8,3.539,65,4.8,2.83,28.5,False,False
+211,Pablo Zielinski,Ipswich,DEF,6.6,4.23,72,2.8,2.52,30.3,False,False
+228,Marco Jansen,Ipswich,FWD,4.7,3.781,79,4.2,2.5,35.3,False,False
+367,Hugo Barros,Nott'm Forest,FWD,4.6,2.323,37,2.8,3.1,13.7,False,False
